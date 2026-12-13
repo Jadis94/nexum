@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jadis94.github.io/nexum/sitemap.xml
+Sitemap: https://associazionenexum.it/sitemap.xml

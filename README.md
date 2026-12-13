@@ -25,7 +25,7 @@ Il sito è composto da pagine statiche:
 | `pages/evento.html` | Pagina di dettaglio di un evento, selezionato tramite parametro (`pages/evento.html?id=<id>`). |
 | `pages/eventi-passati.html` | Archivio degli eventi conclusi (ogni evento vi passa da solo a fine evento). |
 | `pages/quiz.html` | Quiz "Qual è il tuo prossimo livello?": sei domande, risultato in tre livelli e invito a iscriversi. Le risposte non vengono salvate. Invito nella home (`#quiz`). |
-| `404.html` | Pagina mostrata per gli indirizzi inesistenti. Usa percorsi assoluti che partono da `/nexum/`: con un dominio proprio vanno cambiati in `/`. |
+| `404.html` | Pagina mostrata per gli indirizzi inesistenti. Usa percorsi assoluti che partono da `/` (radice del dominio). |
 | `sitemap.xml`, `robots.txt` | Per i motori di ricerca. Aggiungere qui le nuove pagine e i nuovi eventi. |
 
 Il sito è bilingue (italiano e inglese) con **una sola versione di ogni pagina**: i testi stanno nei file `locales/it.po` e `locales/en.po` e la lingua si sceglie con il selettore IT/EN nel menu.

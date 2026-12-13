@@ -1,24 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jadis94.github.io/nexum/index.html</loc>
+    <loc>https://associazionenexum.it/</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://jadis94.github.io/nexum/pages/membri.html</loc>
+    <loc>https://associazionenexum.it/pages/membri.html</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://jadis94.github.io/nexum/pages/manifesto.html</loc>
+    <loc>https://associazionenexum.it/pages/manifesto.html</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://jadis94.github.io/nexum/pages/contatti.html</loc>
+    <loc>https://associazionenexum.it/pages/contatti.html</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://jadis94.github.io/nexum/pages/eventi-passati.html</loc>
+    <loc>https://associazionenexum.it/pages/eventi-passati.html</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://jadis94.github.io/nexum/pages/evento.html?id=aperitivo-introduttivo</loc>
+    <loc>https://associazionenexum.it/pages/evento.html?id=aperitivo-introduttivo</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://jadis94.github.io/nexum/pages/quiz.html</loc>
+    <loc>https://associazionenexum.it/pages/quiz.html</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>

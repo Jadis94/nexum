@@ -11,15 +11,15 @@ msgstr ""
 
 #: index.html
 msgid "home.meta.next-level-dove-il"
-msgstr "NEXUM Relazioni e Competenze – Dove il talento incontra l'esperienza"
+msgstr "NEXUM – Associazione di networking per studenti e professionisti"
 
 #: index.html
 msgid "home.meta.content-next-level-e-un"
-msgstr "NEXUM è un'associazione che crea una rete di professionisti e ne porta l'esperienza a studenti, laureandi, laureati e neolavoratori: networking, talk e formazione."
+msgstr "NEXUM Relazioni e Competenze è l'associazione che crea una rete di professionisti e ne porta l'esperienza a studenti, laureandi, laureati e neolavoratori: networking, talk e formazione."
 
 #: index.html
 msgid "home.meta.content-next-level-dove-il"
-msgstr "NEXUM Relazioni e Competenze – Dove il talento incontra l'esperienza"
+msgstr "NEXUM – Associazione di networking per studenti e professionisti"
 
 #: index.html
 msgid "home.meta.content-una-rete-di-professionisti"
@@ -492,7 +492,7 @@ msgstr "Titolare del trattamento"
 
 #: index.html
 msgid "home.privacy.next-level-associazione-contatto"
-msgstr "Associazione NEXUM Relazioni e Competenze. Contatto: <a href=\"mailto:desilvestrisluca@gmail.com\">desilvestrisluca@gmail.com</a>."
+msgstr "Associazione NEXUM Relazioni e Competenze. Contatto: <a href=\"mailto:nexum.associazione@gmail.com\">nexum.associazione@gmail.com</a>."
 
 #: index.html
 msgid "home.privacy.dati-raccolti"
@@ -763,12 +763,12 @@ msgid "contact.contatti.scarica-il-volantino-di"
 msgstr "Scarica il volantino di NEXUM (PDF)"
 
 #: pages/contatti.html
-msgid "contact.contatti.nome-e-cognome"
-msgstr "Nome e cognome"
+msgid "contact.contatti.nome"
+msgstr "Nome"
 
 #: pages/contatti.html
-msgid "contact.contatti.placeholder-come-ti-chiami"
-msgstr "Come ti chiami?"
+msgid "contact.contatti.cognome"
+msgstr "Cognome"
 
 #: pages/contatti.html
 msgid "contact.contatti.email"
@@ -836,7 +836,7 @@ msgstr "Invio non riuscito"
 
 #: pages/contatti.html
 msgid "contact.contatti.non-siamo-riusciti-a"
-msgstr "Non siamo riusciti a inviare il messaggio. Riprova tra poco, oppure scrivici a <a href=\"mailto:desilvestrisluca@gmail.com\">desilvestrisluca@gmail.com</a>."
+msgstr "Non siamo riusciti a inviare il messaggio. Riprova tra poco, oppure scrivici a <a href=\"mailto:nexum.associazione@gmail.com\">nexum.associazione@gmail.com</a>."
 
 #: pages/contatti.html
 msgid "contact.contatti.invia-con-la-tua"
@@ -1008,8 +1008,11 @@ msgstr "Vedi il prossimo evento →"
 msgid "js.cdLive"
 msgstr "È iniziato!"
 
-msgid "js.errName"
-msgstr "Scrivi il tuo nome e cognome."
+msgid "js.errFirstName"
+msgstr "Scrivi il tuo nome."
+
+msgid "js.errLastName"
+msgstr "Scrivi il tuo cognome."
 
 msgid "js.errEmailEmpty"
 msgstr "Scrivi la tua email."

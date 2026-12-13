@@ -12,14 +12,15 @@ window.Nexum.ready(function (NL) {
   const roleSelect = document.getElementById('contact-role');
   const ENDPOINT = 'https://api.web3forms.com/submit';
   // Chiave pubblica di Web3Forms (pensata per stare nel codice del sito): collega il modulo alla casella di destinazione
-  const ACCESS_KEY = 'f125d1a2-00ad-4d6d-a9fd-bac7d820f595';
+  const ACCESS_KEY = '5b0ab1ec-8c5d-4faf-9693-9cdbc2a16ef3';
   const SEPARATOR = '━━━━━━━━━━━━━━━━━━━━━━━━━━';
 
   const value = id => document.getElementById(id).value.trim();
 
   // Messaggi di errore (italiano o inglese), uno per campo
   const checks = {
-    'contact-name': el => !el.value.trim() ? NL.t('errName') : '',
+    'contact-firstname': el => !el.value.trim() ? NL.t('errFirstName') : '',
+    'contact-lastname': el => !el.value.trim() ? NL.t('errLastName') : '',
     'contact-email': el => !el.value.trim() ? NL.t('errEmailEmpty')
       : !el.validity.valid ? NL.t('errEmailBad') : '',
     'contact-phone': el => el.value.trim() && !/^\+?[\d\s().-]{6,}$/.test(el.value.trim()) ? NL.t('errPhone') : '',
@@ -47,8 +48,9 @@ window.Nexum.ready(function (NL) {
   });
 
   // Arrivando da "Sono…" o da una scheda di "Per te" (contatti.html?profilo=…) il modulo è già adattato
-  const persona = NL.personas[new URLSearchParams(location.search).get('profilo')];
-  if (persona) {
+  const profilo = new URLSearchParams(location.search).get('profilo');
+  const persona = profilo && Object.prototype.hasOwnProperty.call(NL.personas, profilo) ? NL.personas[profilo] : null;
+  if (persona && Number.isInteger(persona.roleIndex)) {
     roleSelect.selectedIndex = persona.roleIndex;
     message.placeholder = persona.placeholder;
   }
@@ -90,6 +92,12 @@ window.Nexum.ready(function (NL) {
 
   form.addEventListener('submit', e => {
     e.preventDefault();
+    // Campo trappola: gli utenti non lo vedono, i bot sì. Se è compilato si finge un invio riuscito senza inviare nulla.
+    if (document.getElementById('contact-website').value) {
+      form.reset();
+      success.style.display = 'flex';
+      return;
+    }
     const results = Object.keys(checks).map(validate);
     if (results.includes(false)) {
       const first = form.querySelector('[aria-invalid="true"]');
@@ -98,7 +106,9 @@ window.Nexum.ready(function (NL) {
     }
 
     const data = {
-      name: value('contact-name'),
+      name: value('contact-firstname') + ' ' + value('contact-lastname'),
+      firstName: value('contact-firstname'),
+      lastName: value('contact-lastname'),
       email: value('contact-email'),
       phone: value('contact-phone'),
       role: value('contact-role'),
@@ -137,7 +147,8 @@ window.Nexum.ready(function (NL) {
         subject: buildSubject(data),
         from_name: data.name,
         botcheck: '',
-        'Nome e cognome': data.name,
+        Nome: data.firstName,
+        Cognome: data.lastName,
         email: data.email,
         Telefono: data.phone || '-',
         Profilo: data.role,

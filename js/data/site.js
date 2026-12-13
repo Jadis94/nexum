@@ -3,7 +3,7 @@
 window.Nexum = Object.assign(window.Nexum || {}, {
 
   // Indirizzo che riceve i messaggi del modulo contatti
-  email: 'desilvestrisluca@gmail.com',
+  email: 'nexum.associazione@gmail.com',
 
   // Modulo Google per l'iscrizione agli eventi (usato da tutti gli eventi che non ne indicano uno proprio)
   registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSePkpnngGptAxI-YdWWcTgDwpXscNg18t49pkOrmG0390bKrQ/viewform',
