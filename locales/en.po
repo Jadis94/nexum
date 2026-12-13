@@ -474,6 +474,14 @@ msgstr "Ideas. People. Impact."
 msgid "common.footer.next-level-associazione-dove"
 msgstr "© <span id=\"footer-year\"></span> Associazione NEXUM Relazioni e Competenze. Where talent meets experience."
 
+#: index.html pages/membri.html pages/manifesto.html pages/contatti.html pages/evento.html pages/eventi-passati.html 404.html
+msgid "common.footer.aria-label-linkedin"
+msgstr "NEXUM on LinkedIn"
+
+#: index.html pages/membri.html pages/manifesto.html pages/contatti.html pages/evento.html pages/eventi-passati.html 404.html
+msgid "common.footer.aria-label-instagram"
+msgstr "NEXUM on Instagram"
+
 #: index.html pages/membri.html pages/manifesto.html pages/contatti.html pages/evento.html pages/eventi-passati.html
 msgid "common.footer.informativa-sulla-privacy"
 msgstr "Privacy policy"
@@ -761,6 +769,10 @@ msgstr "We explain how to join, take part or propose a talk."
 #: pages/contatti.html
 msgid "contact.contatti.scarica-il-volantino-di"
 msgstr "Download the NEXUM flyer (PDF, in Italian)"
+
+#: pages/contatti.html
+msgid "contact.contatti.seguici-sui-social"
+msgstr "Follow us on social media"
 
 #: pages/contatti.html
 msgid "contact.contatti.nome"
