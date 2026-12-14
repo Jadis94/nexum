@@ -27,7 +27,7 @@ window.Nexum.ready(function (NL) {
 
   const recap = past && event.recap ? `<h2>${t('recap')}</h2>${event.recap.map(p => `<p>${p}</p>`).join('')}` : '';
   const gallery = past && event.gallery && event.gallery.length
-    ? `<h2>${t('gallery')}</h2><div class="event-gallery">${event.gallery.map(src => `<button type="button" class="event-photo" data-src="${NL.url(src)}"><img src="${NL.url(src)}" alt="" loading="lazy"></button>`).join('')}</div>` : '';
+    ? `<h2>${t('gallery')}</h2><div class="event-gallery">${event.gallery.map((src, i) => `<button type="button" class="event-photo" data-src="${NL.url(src)}"><img src="${NL.url(src)}" alt="${event.title} – ${i + 1}/${event.gallery.length}" loading="lazy"></button>`).join('')}</div>` : '';
   const slides = past && event.slides && event.slides.length
     ? `<h2>${t('slides')}</h2><ul class="event-slides">${event.slides.map(s => `<li><a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.label}</a></li>`).join('')}</ul>` : '';
 
@@ -93,6 +93,27 @@ window.Nexum.ready(function (NL) {
     });
     dlg.addEventListener('click', () => dlg.close());
   }
+
+  // Dati strutturati per i motori di ricerca (Event di schema.org)
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'Event',
+    name: event.title,
+    description: event.summary,
+    startDate: event.start,
+    endDate: event.end || new Date(new Date(event.start).getTime() + 2 * 3600 * 1000).toISOString(),
+    eventStatus: 'https://schema.org/EventScheduled',
+    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+    location: { '@type': 'Place', name: event.where, address: { '@type': 'PostalAddress', addressLocality: 'Roma', addressCountry: 'IT' } },
+    organizer: { '@type': 'Organization', name: 'NEXUM Relazioni e Competenze', url: 'https://associazionenexum.it/' },
+    url: 'https://associazionenexum.it/pages/evento.html?id=' + encodeURIComponent(event.id)
+  };
+  if (event.image) ld.image = NL.url(event.image);
+  if (!past) ld.offers = { '@type': 'Offer', url: NL.registrationUrl(event), availability: 'https://schema.org/InStock' };
+  const ldTag = document.createElement('script');
+  ldTag.type = 'application/ld+json';
+  ldTag.textContent = JSON.stringify(ld);
+  document.head.appendChild(ldTag);
 
   const calendar = document.getElementById('event-calendar');
   if (calendar) calendar.addEventListener('click', () => NL.downloadIcs(event));

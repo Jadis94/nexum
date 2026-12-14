@@ -15,7 +15,7 @@ msgstr "NEXUM – Networking association for students and professionals"
 
 #: index.html
 msgid "home.meta.content-next-level-e-un"
-msgstr "NEXUM Relazioni e Competenze is an association that builds a network of professionals and brings their experience to students, graduating students, graduates and early-career workers: networking, talks and training."
+msgstr "NEXUM is an association that brings the experience of a network of professionals to students, graduates and early-career workers: networking, talks and training."
 
 #: index.html
 msgid "home.meta.content-next-level-dove-il"
@@ -411,6 +411,30 @@ msgid "home.momenti.title"
 msgstr "From our <em>meetups.</em>"
 
 #: index.html
+msgid "home.momenti.alt-1"
+msgstr "The group of NEXUM aperitivo participants in a group selfie, in the evening in Rome"
+
+#: index.html
+msgid "home.momenti.alt-2"
+msgstr "Participants chatting in the venue during the aperitivo, under blue and purple lights"
+
+#: index.html
+msgid "home.momenti.alt-3"
+msgstr "Crowded room of participants networking under a purple neon sign"
+
+#: index.html
+msgid "home.momenti.alt-4"
+msgstr "Table with NEXUM flyers, «Hello my name is» name tags and glasses ready for the aperitivo"
+
+#: index.html
+msgid "home.momenti.alt-5"
+msgstr "A speaker addressing the group gathered in the venue during the introductory aperitivo"
+
+#: index.html
+msgid "home.momenti.alt-6"
+msgstr "Participants chatting with a drink in hand next to a pink neon sign"
+
+#: index.html
 msgid "home.momenti.tutte-le-foto"
 msgstr "All event photos →"
 
@@ -548,7 +572,7 @@ msgstr "Disclosure of data"
 
 #: index.html
 msgid "home.privacy.i-dati-non-sono"
-msgstr "Data is neither sold nor disseminated. It may be accessed only by authorised persons of the association and by the technical service providers (email and contact form forwarding) needed for its management."
+msgstr "Data is neither sold nor disseminated. It may be accessed only by authorised persons of the association and by the technical service providers (email and contact form forwarding) needed for its management. Some of these providers (Web3Forms, Google, GitHub) may also process data outside the European Economic Area, in particular in the United States; in that case the transfer relies on the safeguards provided by the GDPR (Arts. 44 et seq.), such as an adequacy decision or standard contractual clauses."
 
 #: index.html
 msgid "home.privacy.i-tuoi-diritti"
@@ -576,7 +600,7 @@ msgstr "The site is hosted on GitHub Pages (GitHub, Inc.), which may process tec
 
 #: index.html
 msgid "home.privacy.ultimo-aggiornamento-novembre-2026"
-msgstr "Last updated: November 2026."
+msgstr "Last updated: December 2026."
 
 #: index.html pages/membri.html pages/manifesto.html pages/contatti.html pages/evento.html pages/eventi-passati.html
 msgid "common.page.aria-label-torna-su"

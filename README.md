@@ -49,6 +49,7 @@ locales/
 tools/
   build-locales.js      Genera locales/it.js e en.js dai .po: node tools/build-locales.js
   check-i18n.js         Controllo dei testi: node tools/check-i18n.js
+  build-css.js          Unisce i CSS di main.css in css/bundle.css (quello caricato dalle pagine): node tools/build-css.js
 pages/
   membri.html           Pagina dei membri
   manifesto.html        Pagina del manifesto
@@ -62,7 +63,8 @@ assets/
   members/              Fotografie dei membri
   eventi/               Immagini degli eventi
 css/
-  main.css              Punto di ingresso: importa i fogli di stile nell'ordine corretto
+  main.css              Elenco dei fogli di stile nell'ordine corretto (sorgente)
+  bundle.css            GENERATO da main.css (non modificare): è il file che le pagine caricano
   core/                 Variabili (colori, font), stili di base, pulsanti, animazioni di comparsa, accessibilità
   components/           Header, card, striscia scorrevole, footer, finestra privacy, pulsante "torna su"
   sections/             Stili specifici di ciascuna sezione (hero, about, audience, journey, events, event-detail, faq, contact, members)
@@ -121,7 +123,7 @@ L'invio del modulo manda il messaggio **automaticamente per email** all'indirizz
 ## Convenzioni di sviluppo
 
 - I file JavaScript sono script classici (non moduli ES) e vengono caricati in ordine al termine di ogni pagina; `core/lang.js` va nell'`<head>`. `site.js` e `core/i18n.js` vanno caricati per primi (in quest'ordine), poi i file in `js/data/`. Gli script che usano testi o dati tradotti stanno dentro `Nexum.ready(NL => { … })`, che parte quando i testi sono pronti.
-- L'ordine delle importazioni in `css/main.css` è significativo: `core/reveal.css` e `core/accessibility.css` devono rimanere in coda.
+- Dopo ogni modifica ai CSS si lancia `node tools/build-css.js` (rigenera `css/bundle.css`, da pubblicare insieme ai sorgenti). L'ordine delle importazioni in `css/main.css` è significativo: `core/reveal.css` e `core/accessibility.css` devono rimanere in coda.
 - I percorsi dei file nei dati (`js/data/*.js`, ad esempio `assets/members/foto.jpg`) si scrivono a partire dalla radice del sito; nel codice vanno passati da `Nexum.url(...)`, che li risolve sia dalla home sia dalle pagine in `pages/`. Le pagine in `pages/` puntano a CSS, JS e immagini con `../`.
 - Gli stati dinamici sono espressi con classi con prefisso `is-` (ad esempio `is-active`, `is-visible`).
 - Le immagini vanno ottimizzate prima dell'inserimento, in particolare le fotografie dei membri e il logo.

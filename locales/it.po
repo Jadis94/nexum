@@ -15,7 +15,7 @@ msgstr "NEXUM – Associazione di networking per studenti e professionisti"
 
 #: index.html
 msgid "home.meta.content-next-level-e-un"
-msgstr "NEXUM Relazioni e Competenze è l'associazione che crea una rete di professionisti e ne porta l'esperienza a studenti, laureandi, laureati e neolavoratori: networking, talk e formazione."
+msgstr "NEXUM è l'associazione che porta l'esperienza di una rete di professionisti a studenti, laureandi e neolavoratori: networking, talk e formazione."
 
 #: index.html
 msgid "home.meta.content-next-level-dove-il"
@@ -411,6 +411,30 @@ msgid "home.momenti.title"
 msgstr "Dai nostri <em>incontri.</em>"
 
 #: index.html
+msgid "home.momenti.alt-1"
+msgstr "Il gruppo dei partecipanti all'aperitivo NEXUM in un selfie di gruppo, di sera a Roma"
+
+#: index.html
+msgid "home.momenti.alt-2"
+msgstr "Partecipanti che chiacchierano nel locale durante l'aperitivo, tra luci blu e viola"
+
+#: index.html
+msgid "home.momenti.alt-3"
+msgstr "Sala affollata di partecipanti che fanno networking sotto un'insegna al neon viola"
+
+#: index.html
+msgid "home.momenti.alt-4"
+msgstr "Tavolo con i volantini NEXUM, i cartellini «Hello my name is» e i bicchieri pronti per l'aperitivo"
+
+#: index.html
+msgid "home.momenti.alt-5"
+msgstr "Un intervento davanti al gruppo riunito nel locale durante l'aperitivo introduttivo"
+
+#: index.html
+msgid "home.momenti.alt-6"
+msgstr "Partecipanti che conversano con un drink in mano accanto a un'insegna al neon rosa"
+
+#: index.html
 msgid "home.momenti.tutte-le-foto"
 msgstr "Tutte le foto degli eventi →"
 
@@ -548,7 +572,7 @@ msgstr "Comunicazione dei dati"
 
 #: index.html
 msgid "home.privacy.i-dati-non-sono"
-msgstr "I dati non sono venduti né diffusi. Possono essere accessibili solo a persone autorizzate dell'associazione e ai fornitori di servizi tecnici (posta elettronica e inoltro del modulo contatti) necessari alla gestione."
+msgstr "I dati non sono venduti né diffusi. Possono essere accessibili solo a persone autorizzate dell'associazione e ai fornitori di servizi tecnici (posta elettronica e inoltro del modulo contatti) necessari alla gestione. Alcuni di questi fornitori (Web3Forms, Google, GitHub) possono trattare i dati anche al di fuori dello Spazio Economico Europeo, in particolare negli Stati Uniti; in tal caso il trasferimento avviene sulla base delle garanzie previste dal GDPR (artt. 44 ss.), come la decisione di adeguatezza o le clausole contrattuali standard."
 
 #: index.html
 msgid "home.privacy.i-tuoi-diritti"
@@ -576,7 +600,7 @@ msgstr "Il sito è ospitato su GitHub Pages (GitHub, Inc.), che può trattare da
 
 #: index.html
 msgid "home.privacy.ultimo-aggiornamento-novembre-2026"
-msgstr "Ultimo aggiornamento: novembre 2026."
+msgstr "Ultimo aggiornamento: dicembre 2026."
 
 #: index.html pages/membri.html pages/manifesto.html pages/contatti.html pages/evento.html pages/eventi-passati.html
 msgid "common.page.aria-label-torna-su"

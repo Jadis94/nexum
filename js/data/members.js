@@ -20,7 +20,7 @@ window.Nexum.members = [
     company: 'Wind Tre',
     sectors: ['Telco', 'Business Tech'],
     linkedin: 'https://www.linkedin.com/in/nicholas---napolitano/',
-    photo: 'assets/members/nicholas_napolitano.png'
+    photo: 'assets/members/nicholas_napolitano.jpg'
   },
   {
     name: 'Marco Venturini',
